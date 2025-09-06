@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Order Form</title>
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <form id="order-form">
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" />
+      </div>
+      <div class="mb-3">
+        <label for="radio-group" class="form-label"
+          >Which coffee would you like to order?</label
+        ><br />
+        <input
+          type="radio"
+          name="radio-group"
+          id="turkish-coffee"
+          value="Turkish Coffee"
+          data-price="3"
+        />Turkish Coffee $3 <br />
+        <input
+          type="radio"
+          name="radio-group"
+          id="american-coffee"
+          value="American Coffee"
+          data-price="5"
+        />American Coffee $5 <br />
+        <input
+          type="radio"
+          name="radio-group"
+          id="iced-latte"
+          value="Iced Latte"
+          data-price="7"
+        />Iced Latte $7 <br />
+      </div>
+      <div class="mb-3 form-check">
+        <label for="checkbox-group" class="form-label"
+          >Would you like any extras?</label
+        ><br />
+        <input
+          type="checkbox"
+          name="checkbox-group"
+          id="extra-coffee"
+          value="Extra Coffee"
+          data-price="1.5"
+        />Extra coffee $1.5 <br />
+        <input
+          type="checkbox"
+          name="checkbox-group"
+          id="whipped-cream"
+          value="Whipped Cream"
+          data-price="2"
+        />Whipped Cream $2 <br />
+        <input
+          type="checkbox"
+          name="checkbox-group"
+          id="extra-caramel"
+          value="Extra Caramel"
+          data-price="3"
+        />Extra Caramel $3 <br />
+      </div>
+      <button
+        type="button"
+        class="btn btn-primary"
+        value="Proceed to Summary"
+        onclick="displayOrderSummary()"
+      >
+        Checkout
+      </button>
+    </form>
+    <div class="summary">
+      <p id="summary-paragraph"></p>
+    </div>
+  </body>
+</html>
