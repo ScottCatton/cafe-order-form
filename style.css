@@ -1,0 +1,52 @@
+#order-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  font-family: "Segoe UI", sans-serif;
+}
+#order-form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: #333;
+}
+#order-form input [type="text"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 4px;
+  margin-bottom: 15px;
+}
+#order-form button {
+  margin-top: 20px;
+  padding: 10px 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.summary {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #eef7ee;
+  border-left: 4px solid #4caf50;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #333;
+}
+#order-form input[type="radio"],
+#order-form input[type="checkbox"] {
+  margin-right: 8px;
+  margin-top: 10px;
+}
+.form-group {
+  margin-bottom: 25px;
+}
